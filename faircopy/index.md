@@ -10,6 +10,8 @@ permalink: /faircopy/
 
 **Save any AI chat as a clean PDF.** Faircopy is a Chrome extension that turns ChatGPT, Claude, Gemini, and more into a readable copy—built on your computer, never uploaded.
 
+**Faircopy does not collect data.** Your chats stay on your machine; Faircopy does not track, store, or upload them.
+
 ![Faircopy save chat screenshot](/faircopy/assets/faircopy-screenshot-01-save-chat.png){: style="width: 100%; height: auto;"}
 
 ## How it works

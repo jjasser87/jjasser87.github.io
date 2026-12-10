@@ -1,0 +1,37 @@
+<footer class="site-footer" role="contentinfo">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <p class="footer-title">{{ site.author.name }}</p>
+      <p class="footer-meta">
+        {{ site.author.role }}<br>
+        {{ site.author.department }}<br>
+        {{ site.author.institution }} · {{ site.author.location }}
+      </p>
+    </div>
+
+    <div class="footer-col">
+      <p class="footer-heading">Contact &amp; Office</p>
+      <ul class="footer-list">
+        <li><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></li>
+        <li>{{ site.author.office }} · {{ site.author.phone }}</li>
+        <li><a href="{{ site.author.booking_office_hours }}" target="_blank" rel="noopener noreferrer">Book Office Hours (15 min)</a></li>
+        <li><a href="{{ site.author.booking_one_on_one }}" target="_blank" rel="noopener noreferrer">Book One-on-One (30 min)</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <p class="footer-heading">Profiles</p>
+      <ul class="footer-list">
+        <li><a href="{{ site.author.scholar }}" target="_blank" rel="noopener noreferrer">Google Scholar</a></li>
+        <li><a href="{{ site.author.orcid }}" target="_blank" rel="noopener noreferrer">ORCID</a></li>
+        <li><a href="{{ site.author.github }}" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="{{ site.author.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="{{ site.author.techpolicy }}" target="_blank" rel="noopener noreferrer">Tech Policy Press</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>&copy; {{ 'now' | date: '%Y' }} {{ site.author.short_name }}. Built for clarity, speed, and accessibility.</p>
+  </div>
+</footer>

@@ -1,20 +1,51 @@
 title: "Jasser Jasser"
-description: "Academic Page"
-#logo: "https://github.com/jjasser87/jjasser87.github.io/blob/main/_imgs/jj/JJ_logo.png?raw=true"
+description: "Dr. Jasser (JJ) Jasser — Assistant Professor of Computer Science & Director of Data Analytics at Rollins College. Research in computational social science, AI governance, and data analytics education."
 baseurl: ""
-url: "https://jjasser87.github.io"
-header_pages:
-  - index.md
-  - CV.md
+url: "https://www.jjasser.com"
+lang: "en-US"
+
+author:
+  name: "Dr. Jasser (JJ) Jasser"
+  short_name: "Jasser Jasser"
+  role: "Assistant Professor of Computer Science & Director of Data Analytics"
+  institution: "Rollins College"
+  department: "Department of Mathematics and Computer Science"
+  location: "Winter Park, FL"
+  email: "jjasser@rollins.edu"
+  office: "Bush Science Center 118C"
+  phone: "(407) 646-2479"
+  office_hours: "Tuesdays & Thursdays, 10:00 AM – 11:30 AM (walk-in, appointment, or Microsoft Teams)"
+  booking_office_hours: "https://outlook.office.com/bookwithme/user/076be0e671284f60b2d0d082a9038dce@Rollins.edu/meetingtype/SVRwCe7HMUGxuT6WGxi68g2?anonymous&ep=mcard"
+  booking_one_on_one: "https://outlook.office.com/bookwithme/user/076be0e671284f60b2d0d082a9038dce@Rollins.edu/meetingtype/qCjbLzqyK06zvPbGulHQZQ2?anonymous&ep=mcard"
+  orcid: "https://orcid.org/0000-0002-1989-7861"
+  scholar: "https://scholar.google.com/citations?user=6lnljv4AAAAJ"
+  github: "https://github.com/jjasser87"
+  linkedin: "https://www.linkedin.com/in/jjasser/"
+  techpolicy: "https://www.techpolicy.press/author/jj-jasser/"
+
 nav_links:
   - title: "Home"
     url: "/"
-  - title: "CV"
-    url: "/cv/"
+  - title: "Research"
+    url: "/research/"
   - title: "Courses"
     url: "/courses/"
-  - title: "Chatscan"
-    url: "/chatscan/"
-remote_theme: pages-themes/minimal@v0.2.0
+  - title: "Projects"
+    url: "/projects/"
+  - title: "CV"
+    url: "/cv/"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
 plugins:
-- jekyll-remote-theme # add this line to the plugins list if you already have one
+  - jekyll-seo-tag
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
